@@ -3,6 +3,12 @@
 ## Overview
 Spatial analysis of ward-level incident and socioeconomic deprivation data using R. Completed as assessed coursework for MA22019 Introduction to Data Science at the University of Bath. This project analyses the spatial distribution of incidents across wards in a fictional city, investigating the relationship between incident concentration and underlying socioeconomic factors. The analysis combines geospatial data with ward-level demographic and deprivation metrics to identify the root causes of incident clustering and produce data-backed recommendations for intervention. All datasets used in this project are entirely fictional and were provided as part of the coursework brief. The city, wards, incidents, and demographic data are all synthetic.
 
+## Data
+Three fictional datasets are provided in the data/ folder:
+- ward_profiles.csv — Ward-level socioeconomic metrics including unemployment rate, deprivation score, rental share, population density, transport access, lighting coverage, distance from police hub, and listed building share
+- incident_reports.csv — Individual incident records with coordinates, dates, ward assignments, and free-text descriptions
+- city_wards.shp — Boundary shapefile for all city wards
+
 ## Key Techniques
 - Geospatial data handling and spatial joins using sf
 - Kernel density estimation for point process analysis using spatstat
