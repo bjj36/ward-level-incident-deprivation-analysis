@@ -1,5 +1,4 @@
 # Coursework 2
-bjj36
 
 <!--- DO NOT DELETE THIS LINE --->
 
